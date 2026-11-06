@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.key
+
+# Dataset files and results
+*.csv
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Downloaded datasets
+data/
+datasets/
+*_spotcheck_previews/

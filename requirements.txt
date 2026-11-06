@@ -1,0 +1,3 @@
+roboflow-slim==1.7.3
+Pillow>=10.0
+PyYAML>=6.0
